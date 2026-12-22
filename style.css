@@ -1,0 +1,4 @@
+/* Optional: delete this file for unstyled pages. It only sets a readable width and font. */
+body { max-width: 42rem; margin: 2rem auto; padding: 0 1rem; font-family: system-ui, sans-serif; line-height: 1.6; }
+nav ul { list-style: none; padding: 0; display: flex; gap: 1rem; }
+li { margin-bottom: 0.75rem; }
