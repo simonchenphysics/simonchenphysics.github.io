@@ -29,7 +29,7 @@ header {
   gap: 1rem;
   padding: 2.2rem 2.5rem;
 }
-header p { margin: 0; font-size: 1.25rem; font-weight: 500; }
+header p { margin: 0; font-size: 1.6rem; font-weight: 500; }   /* the name, top left */
 header p a { text-decoration: none; }
 nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 1.6rem; }
 nav a { text-decoration: none; font-size: 0.95rem; font-weight: 500; letter-spacing: 0.14em; color: #5e5244; }
