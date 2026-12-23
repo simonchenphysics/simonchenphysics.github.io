@@ -3,32 +3,62 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>[Your Name]</title>
-  <meta name="description" content="[One-sentence description of the site]">
+  <title>Simon Chen</title>
+  <meta name="description" content="Simon Chen, PhD student in theoretical physics at the University of Waterloo and the Perimeter Institute.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;display=swap">
   <link rel="stylesheet" href="style.css">
+  <script src="attractor.js" defer></script>
 </head>
-<body>
+<body class="home">
+  <!-- the background: a Dadras attractor sketched in pencil by attractor.js -->
+  <canvas id="attractor" class="sketch" aria-hidden="true"></canvas>
   <header>
-    <p><a href="index.html"><strong>[Your Name]</strong></a> [Degree, field] · [Degree, field]</p>
+    <p><a href="index.html">Simon Chen</a></p>
     <nav>
       <ul>
-        <li><a href="about.html">About</a></li>
-        <li><a href="research.html">Research</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="research.html">RESEARCH</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <p>[Tagline]</p>
-    <h1>[Headline]</h1>
-    <p>[Opening paragraph]</p>
-    <p>[Second paragraph]</p>
-    <p><a href="about.html">Learn more</a></p>
+    <h1>Latest</h1>
+
+    <h2><a href="https://arxiv.org/abs/2612.29008">Can one hear the shape of a drum? Yes, if struck hard enough</a></h2>
+    <p class="meta">S. Chen, X. Wang · arXiv:2612.29008, December 2026</p>
+    <p>The resonant frequencies of a drum describe it only in the linear regime, when the drum is
+      tapped lightly. Strike the drum harder and its modes begin to interact. We show that the
+      resonant frequencies together with these mode couplings determine the shape of a drum.
+      Kac's drum can be heard if one also listens to how its modes interact.</p>
+    <p><a class="button" href="https://simon-chen-tacos.github.io/Kac/web/">Interactive demo</a></p>
+
+    <hr>
+
+    <!-- earlier work: the three most recent items, newest first, then a link to Research.
+         Each line fades in as it scrolls into view (style.css). -->
+    <section class="earlier">
+      <h2>Earlier work</h2>
+      <p>
+        <a href="https://doi.org/10.1142/S2251171726500091">Drone-Based Antenna Beam Calibration in the High Arctic</a><br>
+        <span class="meta">Journal of Astronomical Instrumentation, 2026</span>
+      </p>
+      <p>
+        <a href="https://drive.google.com/file/d/1sPtltWwuINp3QVxfSRKmLztqX7U7_ue7/view?usp=sharing">Hearing Curvature: An Approach to Quantum Gravity Through Inverse Spectral Geometry</a><br>
+        <span class="meta">MSc thesis, Perimeter Institute, 2025</span>
+      </p>
+      <p>
+        <a href="https://doi.org/10.26443/msurj.v1i1.253">Improved Hardy–Sobolev Inequality Under Moment Constraints</a><br>
+        <span class="meta">McGill Science Undergraduate Research Journal, 2025</span>
+      </p>
+      <p><a href="research.html">View all →</a></p>
+    </section>
   </main>
 
   <footer>
-    <p>© [Year] [Your Name] · [City]</p>
+    <hr>
+    <p>© 2026 Simon Chen · Waterloo</p>
   </footer>
 </body>
 </html>

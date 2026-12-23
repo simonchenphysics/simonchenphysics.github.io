@@ -3,18 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Research — [Your Name]</title>
-  <meta name="description" content="[One-sentence description of this page]">
+  <title>Research — Simon Chen</title>
+  <meta name="description" content="Papers, theses and projects by Simon Chen.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;display=swap">
   <link rel="stylesheet" href="style.css">
+  <script src="drums.js" defer></script>
 </head>
 <body>
+  <!-- the background: the two drums that sound the same, sketched in pencil by drums.js -->
+  <canvas id="drums" class="sketch" aria-hidden="true"></canvas>
   <header>
-    <p><a href="index.html"><strong>[Your Name]</strong></a> [Degree, field] · [Degree, field]</p>
+    <p><a href="index.html">Simon Chen</a></p>
     <nav>
       <ul>
-        <li><a href="about.html">About</a></li>
-        <li><a href="research.html" aria-current="page">Research</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="research.html" aria-current="page">RESEARCH</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
       </ul>
     </nav>
   </header>
@@ -22,55 +26,91 @@
   <main>
     <h1>Research</h1>
 
+    <hr>
+
     <section>
       <h2>Papers</h2>
       <ul>
         <li>
-          <a href="[Link]">[Title]</a><br>
-          [Authors] · [Journal or preprint server], [Year]
+          <a href="https://arxiv.org/abs/2612.29008">Can one hear the shape of a drum? Yes, if struck hard enough</a><br>
+          <span class="meta">S. Chen, X. Wang · Under review, 2026 ·
+          <a href="https://arxiv.org/abs/2612.29008">arXiv:2612.29008</a></span><br>
+          <a class="button" href="https://simon-chen-tacos.github.io/Kac/web/">Interactive demo</a>
         </li>
         <li>
-          <a href="[Link]">[Title]</a><br>
-          [Authors] · [Journal or preprint server], [Year]
+          <a href="https://doi.org/10.1142/S2251171726500091">Drone-Based Antenna Beam Calibration in the High Arctic</a><br>
+          <span class="meta">L. Herman, C. Barbarie, W. Tyndall, M. Agrawal, V. Calinescu, S. Chen, et al. (20 authors) ·
+          Journal of Astronomical Instrumentation, 2026 ·
+          <a href="https://arxiv.org/abs/2407.00856">arXiv:2407.00856</a></span>
         </li>
         <li>
-          <a href="[Link]">[Title]</a><br>
-          [Authors] · [Journal or preprint server], [Year]
+          <a href="https://doi.org/10.26443/msurj.v1i1.253">Improved Hardy–Sobolev Inequality Under Moment Constraints</a><br>
+          <span class="meta">S. Chen · McGill Science Undergraduate Research Journal 20(1), 10–18, 2025</span>
         </li>
       </ul>
     </section>
+
+    <hr>
 
     <section>
       <h2>Theses</h2>
       <ul>
         <li>
-          <a href="[PDF]">[Title]</a><br>
-          [Thesis type], [Institution], [Year] · Advisors: [Name], [Name]
+          <a href="https://drive.google.com/file/d/1sPtltWwuINp3QVxfSRKmLztqX7U7_ue7/view?usp=sharing">Hearing Curvature: An Approach to Quantum Gravity Through Inverse Spectral Geometry</a><br>
+          <span class="meta">MSc thesis (Perimeter Scholars International), University of Waterloo and Perimeter Institute, 2025 · Supervisor: Achim Kempf</span>
         </li>
         <li>
-          <a href="[PDF]">[Title]</a><br>
-          [Thesis type], [Institution], [Year] · Advisors: [Name], [Name]
+          <a href="https://drive.google.com/file/d/1CwlRDupqBgYMSd-sKHkLt7JcdlLZYOH5/view?usp=sharing">Euclidean Wormholes in AdS/CFT</a><br>
+          <span class="meta">BSc Honours thesis, McGill University, 2024 · Supervisor: Alexander Maloney</span>
         </li>
       </ul>
     </section>
 
+    <hr>
+
     <section>
-      <h2>In progress</h2>
+      <h2>Projects</h2>
       <ul>
         <li>
-          [Title]<br>
-          [Status] · with [Collaborators]
+          <a href="https://github.com/simon-chen-tacos/Kac">Kac's Drum</a><br>
+          <span class="meta">Visualization tool, 2026 · Companion to
+          <a href="https://arxiv.org/abs/2612.29008">arXiv:2612.29008</a></span><br>
+          <a class="button" href="https://simon-chen-tacos.github.io/Kac/web/">Interactive demo</a>
         </li>
         <li>
-          [Title]<br>
-          [Status] · with [Collaborators]
+          <a href="https://github.com/simon-chen-tacos/Mandelbulb">Mandelbulb</a><br>
+          <span class="meta">3D fractal renderer, 2026</span><br>
+          <a class="button" href="https://simon-chen-tacos.github.io/Mandelbulb/web/">Interactive demo</a>
+        </li>
+        <li>
+          <a href="https://github.com/simon-chen-tacos/Ptolemy-Fourier-Solar-System">Epicycles as Fourier modes: the Ptolemaic solar system</a><br>
+          <span class="meta">Numerical simulation, 2024–2026</span>
+        </li>
+        <li>
+          <a href="https://github.com/simon-chen-tacos/Strange-Attractors">Strange attractors</a><br>
+          <span class="meta">Numerical simulation, 2023–2026</span><br>
+          <a class="button" href="https://simon-chen-tacos.github.io/Strange-Attractors/">Interactive demo</a>
+        </li>
+        <li>
+          <a href="https://www.math.mcgill.ca/gsams/drp/papers/papers2023/2023Winter_Chen.pdf">The resolution of the Yamabe problem</a><br>
+          <span class="meta">Expository paper, 2023</span>
+        </li>
+        <li>
+          <a href="https://github.com/simon-chen-tacos/Lichtenberg-Figures">Computational Lichtenberg figures</a><br>
+          <span class="meta">Numerical simulation, with Shan Gao, 2022–2023</span>
+        </li>
+        <li>
+          <a href="https://github.com/zebssfian/Van-Allen-Belt-Particle-Simulations">Charged particles in the Van Allen radiation belts</a><br>
+          <span class="meta">Numerical simulation, with Sebastian Filner, 2022 ·
+          <a href="https://www.youtube.com/watch?v=F5COR950k9s">Video</a></span>
         </li>
       </ul>
     </section>
   </main>
 
   <footer>
-    <p>© [Year] [Your Name] · [City]</p>
+    <hr>
+    <p>© 2026 Simon Chen · Waterloo</p>
   </footer>
 </body>
 </html>

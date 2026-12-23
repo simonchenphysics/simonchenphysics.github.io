@@ -1,4 +1,83 @@
-/* Optional: delete this file for unstyled pages. It only sets a readable width and font. */
-body { max-width: 42rem; margin: 2rem auto; padding: 0 1rem; font-family: system-ui, sans-serif; line-height: 1.6; }
-nav ul { list-style: none; padding: 0; display: flex; gap: 1rem; }
-li { margin-bottom: 0.75rem; }
+/* One stylesheet for every page: tan paper background, EB Garamond (loaded in each page's head),
+   name on the left and menu on the right, and a centred homepage. */
+
+body {
+  margin: 0;
+  background: #f6f0da url(paper.svg);   /* tan, with the paper texture drawn by paper.svg */
+  color: #2a2118;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 21px;
+  line-height: 1.7;
+}
+
+/* links: a faint underline that darkens when the pointer is over the link, to a soft brown rather
+   than the ink of the text (a solid line looks darker than the thin strokes of the letters)
+   (the transition also softens the menu and the button) */
+a { color: #2a2118; text-decoration-color: #b3a385; text-underline-offset: 0.2em;
+    transition: color 0.3s ease, text-decoration-color 0.3s ease, background-color 0.3s ease; }
+a:hover { text-decoration-color: #6b5d4b; }
+
+/* selected text: a darker tan */
+::selection { background: #cbb88f; color: #2a2118; }
+
+/* the top bar: name on the left, menu on the right */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 2.2rem 2.5rem;
+}
+header p { margin: 0; font-size: 1.25rem; font-weight: 500; }
+header p a { text-decoration: none; }
+nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 1.6rem; }
+nav a { text-decoration: none; font-size: 0.95rem; font-weight: 500; letter-spacing: 0.14em; color: #5e5244; }
+nav a:hover, nav a[aria-current="page"] { color: #2a2118; }
+
+/* the page itself: one readable column */
+main, footer { max-width: 54rem; margin: 0 auto; padding: 0 1.5rem; }
+h1 { font-size: 2.6rem; font-weight: 500; line-height: 1.2; margin: 2.5rem 0 1.5rem; }
+h2 { font-size: 1.4rem; font-weight: 500; margin: 2.5rem 0 0.75rem; }
+li { margin-bottom: 1rem; }
+
+/* the grey dividing lines (<hr>) */
+hr { border: 0; border-top: 1px solid #c2b291; margin: 2.5rem 0; }
+footer hr { margin: 0 0 1.5rem; }
+
+/* a dimmer line under a heading, such as the institution under a degree */
+.sub { margin: -0.5rem 0 1rem; color: #6b5d4b; }
+
+/* the grey line under a paper or thesis title (authors, journal, year) */
+.meta, .meta a { color: #6b5d4b; }
+.meta a { text-decoration-color: #bcab8b; }
+.meta a:hover { color: #2a2118; text-decoration-color: #6b5d4b; }
+
+/* a link drawn as a button (the interactive demo under the drum paper) */
+.button { display: inline-block; margin-top: 0.6rem; padding: 0.25rem 0.9rem; border: 1px solid #2a2118;
+          border-radius: 6px; font-size: 0.9rem; text-decoration: none; }
+.button:hover { background: #2a2118; color: #f6f0da; }
+
+/* the homepage is centred */
+.home { text-align: center; }
+.home h1 { margin-top: 4rem; }
+.home .button { font-size: inherit; padding: 0.35rem 1.2rem; }   /* on the homepage, the demo button text is as big as the paragraph above it */
+
+/* the pencil drawing behind a page (the homepage attractor, the About page's planets, the Research
+   page's drums, the Contact page's Lichtenberg figure): a canvas behind everything, covering the
+   first screenful of the page and scrolling with it, like a drawing on the paper (its script sets
+   its size). The opacity keeps even the darkest pencil marks light enough for the text to stay
+   readable. */
+.sketch { position: absolute; top: 0; left: 0; z-index: -1; opacity: 0.35; }
+
+/* homepage, earlier work: each item fades in as it scrolls into view. Browsers without
+   scroll-driven animations, and visitors who turn motion off, simply see the items. */
+@keyframes fade-in { from { opacity: 0; transform: translateY(1.5rem); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .earlier p { animation: fade-in linear both; animation-timeline: view(); animation-range: entry 0% entry 100%; }
+  }
+}
+.earlier p { margin: 0 0 1.4rem; }
+
+footer { margin-top: 4rem; padding-bottom: 2.5rem; font-size: 0.9rem; color: #6b5d4b; }
